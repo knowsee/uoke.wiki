@@ -1,7 +1,7 @@
-Documents
+First use
 -------------
 
-Anywhere uoke create website is so **fastest!**
+uoke create website is so **fastest!**
 
 > **Install:**
 
