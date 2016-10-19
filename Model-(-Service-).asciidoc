@@ -1,0 +1,27 @@
+Create new Model ( Service )
+-------------
+
+Create file in /core/Service/{ServiceName}.php
+
+The code must be like this
++++<?php
+    namespace Services;
+    use Factory\Db;
+    class {ServiceName} {
+
+    const TABLE_NAME = 'service';
+    public static function getMyList() {
+        /**
+         * $listCount is this query return numRows
+         */
+        list($listCount, $list) = self::table()->where()->getList();
+        foreach($list as $key => $value) {
+            $tableList[] = $value;
+        }
+        return $tableList;
+    }
+
+    private static function table($table = self::TABLE_NAME) {
+        return Db::getInstance()->table($table);
+    }
+}+++
