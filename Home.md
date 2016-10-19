@@ -1,10 +1,10 @@
 ## Welcome to uoke Wiki
 
-## We are so glad you enjoy uoke.
+**We are so glad you enjoy uoke.**
 
-## So you can get help in wiki.
+**So you can get help in wiki.**
 
-## Think about what something can you get in wiki?
+**Think about what something can you get in wiki?**
 
 Install? Create something in this framework? How can you build a new project?
 
